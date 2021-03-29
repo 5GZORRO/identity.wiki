@@ -4,6 +4,8 @@ To have these capabilities, it must be initialized with these flags:
 
     aca-py start --inbound-transport http 0.0.0.0 8022 --outbound-transport http --endpoint http://0.0.0.0:8022 --label RegulatorAgent --seed Agent000000000000000000000000000 --admin 0.0.0.0 8023 --admin-insecure-mode --auto-ping-connection --auto-accept-invites --auto-accept-requests --auto-respond-credential-offer --auto-respond-credential-proposal --auto-respond-credential-request--auto-store-credential --wallet-key secret --wallet-name RegulatorAgent --wallet-type indy --genesis-url http://172.0.0.0:9000/genesis
 
+The following table explains the meaning of each flag used at agent startup.
+
 | **Boot_Parameters**                 | **Example**                                                                 | **Description**                                                                                                                                                                                                                       |
 | ----------------------------------- | --------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |`aca-py start`                         |                                                                             | Start command                                                                                                                                                                                                                         |
