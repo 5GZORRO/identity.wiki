@@ -1,4 +1,4 @@
-# Holder Agent (Provider)
+# Holder Agent (TradingProvider)
 **This agent is able to establish connections with other agents.**
 To have these capabilities, it must be initialized with these flags:
 
