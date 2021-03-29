@@ -1,4 +1,4 @@
-# Verifier Agent (Consumer)
+# Verifier Agent (Trading Consumer)
 **This agent is able to establish connections with other agents, and is able to verify credentials.**
 To have these capabilities, it must be initialized with these flags:
 
