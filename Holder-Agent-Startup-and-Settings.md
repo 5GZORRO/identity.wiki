@@ -2,7 +2,7 @@
 **This agent is able to establish connections with other agents.**
 To have these capabilities, it must be initialized with these flags:
 
-    aca-py start --inbound-transport http 0.0.0.0 8022 --outbound-transport http --endpoint http://0.0.0.0:8022 --label ProviderAgent --seed Agent000000000000000000000000000 --admin 0.0.0.0 8023 --admin-insecure-mode --auto-ping-connection --auto-accept-invites --auto-accept-requests --wallet-key secret --wallet-name ProviderAgent--wallet-type indy --genesis-url http://172.0.0.0:9000/genesis
+    aca-py start --inbound-transport http 0.0.0.0 8022 --outbound-transport http --endpoint http://0.0.0.0:8022 --label ProviderAgent --seed Agent000000000000000000000000000 --admin 0.0.0.0 8023 --admin-insecure-mode --auto-ping-connection --auto-accept-invites --auto-accept-requests --wallet-key secret --wallet-name ProviderAgent --wallet-type indy --genesis-url http://172.0.0.0:9000/genesis
 
 The following table explains the meaning of each flag used at agent startup.
 
