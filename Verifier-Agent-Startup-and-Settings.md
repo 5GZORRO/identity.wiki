@@ -2,7 +2,7 @@
 **This agent is able to establish connections with other agents, and is able to verify credentials.**
 To have these capabilities, it must be initialized with these flags:
 
-    aca-py start --inbound-transport http 0.0.0.0 8040 --outbound-transport http --endpoint http://0.0.0.0:8040 --label VerifierAgent_Consumer --seed AgentConsumer0000000000000000000 --admin 0.0.0.0 8041 --admin-insecure-mode --auto-ping-connection --auto-accept-invites --auto-accept-requests --auto-verify-presentation --wallet-key secret --wallet-name ConsumerAgent --wallet-type indy --genesis-url http://172.0.0.0:9000/genesis
+    aca-py start --inbound-transport http 0.0.0.0 8040 --outbound-transport http --endpoint http://0.0.0.0:8040 --label VerifierAgent_Consumer --seed AgentConsumer0000000000000000000 --admin 0.0.0.0 8041 --admin-insecure-mode --auto-ping-connection --auto-accept-invites --auto-accept-requests --auto-verify-presentation --wallet-key secret --wallet-name ConsumerAgent --wallet-type indy --auto-provision  --genesis-url http://172.0.0.0:9000/genesis
 
 
 The following table explains the meaning of each flag used at agent startup
