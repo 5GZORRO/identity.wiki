@@ -4,6 +4,8 @@ To have these capabilities, it must be initialized with these flags:
 
     aca-py start --inbound-transport http 0.0.0.0 8030 --outbound-transport http --endpoint http://0.0.0.0:8030 --label HolderAgent_Provider --seed AgentProvider0000000000000000000 --admin 0.0.0.0 8031 --admin-insecure-mode --auto-ping-connection --auto-accept-invites --auto-accept-requests --auto-respond-credential-offer --auto-store-credential --auto-respond-presentation-request --wallet-key secret --wallet-name ProviderAgent --wallet-type indy --auto-provision --genesis-url http://0.0.0.0:9000/genesis
 
+**Note:** Remember to register the Agent's **seed** on the VON-Network before deployment
+
 The following table explains the meaning of each flag used at agent startup.
 
 | **Boot_Parameters**                 | **Example**                                                                 | **Description**                                                                                                                                                                                                                       |
