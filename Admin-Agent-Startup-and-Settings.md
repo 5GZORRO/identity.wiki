@@ -1,4 +1,4 @@
-# IssuerAgent (Regulator )
+# Admin Agent
 **This agent is able to establish connections with other agents, and is able to issue credentials.**
 To have these capabilities, it must be initialized with these flags:
 
