@@ -1,4 +1,4 @@
-# Admin Agent
+# Regulator Agent
 **This agent is able to establish connections with other agents, is able to issue credentials, and is able to verify credentials.**
 To have these capabilities, it must be initialized with these flags:
 
