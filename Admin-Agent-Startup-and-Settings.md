@@ -2,7 +2,7 @@
 **This agent is able to establish connections with other agents, and is able to issue credentials.**
 To have these capabilities, it must be initialized with these flags:
 
-    aca-py start --inbound-transport http 0.0.0.0 8020 --outbound-transport http --endpoint http://0.0.0.0:8020 --label IssuerAgent_Regulator --seed AgentRegulator000000000000000000 --admin 0.0.0.0 8021 --admin-insecure-mode --auto-ping-connection --auto-accept-invites --auto-accept-requests --wallet-key secret --wallet-name RegulatorAgent --wallet-type indy --auto-provision --genesis-url http://0.0.0.0:9000/genesis
+    aca-py start --inbound-transport http 0.0.0.0 8020 --outbound-transport http --endpoint http://0.0.0.0:8020 --label IssuerAgent_Regulator --seed AgentRegulator000000000000000000 --admin 0.0.0.0 8021 --admin-insecure-mode --auto-ping-connection --auto-accept-invites --auto-accept-requests --auto-respond-credential-offer --auto-respond-credential-proposal --auto-respond-credential-request --auto-store-credential --auto-respond-presentation-request --auto-verify-presentation --wallet-key secret --wallet-name RegulatorAgent --wallet-type indy --auto-provision --genesis-url http://0.0.0.0:9000/genesis
 
 **Note:** Remember to register the Agent's **seed** on the VON-Network before deployment
 
